@@ -2,6 +2,42 @@
 # Change Log for krail-service-api
 
 
+# [0.11.1.0](https://github.com/davidsowerby/krail-service-api/tree/) (2017-10-18)
+
+## Summary
+
+- Updated dependencies and gradle wrapper
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated dependencies and gradle wrapper
+
+
+---
+---
+
+# [0.11.0.0.27d7c61](https://github.com/davidsowerby/krail-service-api/tree/0.11.0.0.27d7c61) (2017-08-22)
+
+## Summary
+
+- Updated krail-i18n-api
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated krail-i18n-api
+
+
+---
+---
+
 # [0.10.0.1.3402dcf](https://github.com/davidsowerby/krail-service-api/tree/0.10.0.1.3402dcf) (2017-08-19)
 
 ## Summary
