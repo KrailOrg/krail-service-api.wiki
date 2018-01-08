@@ -2,7 +2,25 @@
 # Change Log for krail-service-api
 
 
-# [0.11.1.0](https://github.com/davidsowerby/krail-service-api/tree/) (2017-10-18)
+# [0.12.0.0](https://github.com/davidsowerby/krail-service-api/tree/) (2018-01-08)
+
+## Summary
+
+- Using new EventBus wrapper from eventbus-api and eventbus-mbassador
+
+
+## Issues closed
+   None
+
+## Detail
+
+Using new EventBus wrapper from eventbus-api and eventbus-mbassador
+
+
+---
+---
+
+# [0.11.1.0](https://github.com/davidsowerby/krail-service-api/tree/0.11.1.0) (2017-10-18)
 
 ## Summary
 
