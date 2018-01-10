@@ -2,7 +2,27 @@
 # Change Log for krail-service-api
 
 
-# [0.12.0.0](https://github.com/davidsowerby/krail-service-api/tree/) (2018-01-08)
+# [0.13.0.0](https://github.com/davidsowerby/krail-service-api/tree/) (2018-01-10)
+
+## Summary
+
+- Removed dependency on eventbus-mbassador.  Use MessageBus in place of MessageBusProvider
+
+
+## Issues closed
+   None
+
+## Detail
+
+Removed dependency on eventbus-mbassador.  Use MessageBus in place of MessageBusProvider
+
+AbstractService uses MessageBus.subscribe(this) in its constructor, in place of the MBassador specific @Listener, to enable drop in bus implementations.
+
+
+---
+---
+
+# [0.12.0.0](https://github.com/davidsowerby/krail-service-api/tree/0.12.0.0) (2018-01-08)
 
 ## Summary
 
