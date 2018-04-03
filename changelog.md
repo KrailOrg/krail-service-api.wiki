@@ -2,7 +2,25 @@
 # Change Log for krail-service-api
 
 
-# [0.13.0.0](https://github.com/davidsowerby/krail-service-api/tree/) (2018-01-10)
+# [0.14.0.0](https://github.com/davidsowerby/krail-service-api/tree/) (2018-04-03)
+
+## Summary
+
+- SerializationSupport added to test.  Kotlin, Gradle and KayTee updated
+
+
+## Issues closed
+   None
+
+## Detail
+
+SerializationSupport added to test.  Kotlin, Gradle and KayTee updated
+
+
+---
+---
+
+# [0.13.0.0](https://github.com/davidsowerby/krail-service-api/tree/0.13.0.0) (2018-01-10)
 
 ## Summary
 
