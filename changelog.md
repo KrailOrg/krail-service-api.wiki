@@ -2,7 +2,25 @@
 # Change Log for krail-service-api
 
 
-# [0.14.0.0](https://github.com/davidsowerby/krail-service-api/tree/) (2018-04-03)
+# [0.14.1.0](https://github.com/davidsowerby/krail-service-api/tree/) (2018-04-09)
+
+## Summary
+
+- Getters added for SerializationSupport and Translate to make them accessible to sub-classes
+
+
+## Issues closed
+   None
+
+## Detail
+
+Getters added for SerializationSupport and Translate to make them accessible to sub-classes
+
+
+---
+---
+
+# [0.14.0.0](https://github.com/davidsowerby/krail-service-api/tree/0.14.0.0) (2018-04-03)
 
 ## Summary
 
