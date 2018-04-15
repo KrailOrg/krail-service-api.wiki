@@ -2,7 +2,43 @@
 # Change Log for krail-service-api
 
 
-# [0.14.1.0](https://github.com/davidsowerby/krail-service-api/tree/) (2018-04-09)
+# [0.15.0.0](https://github.com/davidsowerby/krail-service-api/tree/) (2018-04-15)
+
+## Summary
+
+- Simplified the API, and all dependency management removed.  Migrated fully to Kotlin
+- Dependency management removed, tests disabled pre rewrite
+- Removed dependency management
+
+
+## Issues closed
+
+### Quality
+- [1](https://github.com/KrailOrg/krail-service-api/issues/1) Rename ServicesModule ServiceModule
+ 
+
+
+## Detail
+
+Simplified the API, and all dependency management removed.  Migrated fully to Kotlin
+
+Also Fix [1](https://github.com/KrailOrg/krail-service-api/issues/1) as there is no ServiceModule any more
+
+
+---
+
+Dependency management removed, tests disabled pre rewrite
+
+
+---
+
+Removed dependency management
+
+
+---
+---
+
+# [0.14.1.0](https://github.com/davidsowerby/krail-service-api/tree/0.14.1.0) (2018-04-09)
 
 ## Summary
 
