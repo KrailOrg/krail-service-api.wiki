@@ -2,7 +2,27 @@
 # Change Log for krail-service-api
 
 
-# [0.15.0.0](https://github.com/davidsowerby/krail-service-api/tree/) (2018-04-15)
+# [0.15.1.0](https://github.com/davidsowerby/krail-service-api/tree/) (2018-04-15)
+
+## Summary
+
+- stop() called from finalize().  Enables removal of AOP, see [683](https://github.com/KrailOrg/krail/issues/683)
+
+
+## Issues closed
+   None
+
+## Detail
+
+stop() called from finalize().  Enables removal of AOP, see [683](https://github.com/KrailOrg/krail/issues/683)
+
+Gradle updated to 4.4.1
+
+
+---
+---
+
+# [0.15.0.0](https://github.com/davidsowerby/krail-service-api/tree/0.15.0.0) (2018-04-15)
 
 ## Summary
 
