@@ -2,7 +2,37 @@
 # Change Log for krail-service-api
 
 
-# [0.15.2.0](https://github.com/davidsowerby/krail-service-api/tree/) (2018-04-15)
+# [0.15.3.0](https://github.com/davidsowerby/krail-service-api/tree/) (2018-04-15)
+
+## Summary
+
+- javadoc update
+- Make deserialisation hook functions open
+- Uses empty Object array as lock.  It is serializable
+
+
+## Issues closed
+   None
+
+## Detail
+
+javadoc update
+
+
+---
+
+Make deserialisation hook functions open
+
+
+---
+
+Uses empty Object array as lock.  It is serializable
+
+
+---
+---
+
+# [0.15.2.0](https://github.com/davidsowerby/krail-service-api/tree/0.15.2.0) (2018-04-15)
 
 ## Summary
 
@@ -181,36 +211,6 @@ Updated dependencies and gradle wrapper
 ## Detail
 
 Updated krail-i18n-api
-
-
----
----
-
-# [0.10.0.1.3402dcf](https://github.com/davidsowerby/krail-service-api/tree/0.10.0.1.3402dcf) (2017-08-19)
-
-## Summary
-
-- Enabled changelog generation
-- Moved in AbstractServiceModule and supporting classes, this needs to be in the API.  MockService implementations provided in the test package to assist testing
-- ServiceEdgeTest added
-
-
-## Issues closed
-   None
-
-## Detail
-
-Enabled changelog generation
-
-
----
-
-Moved in AbstractServiceModule and supporting classes, this needs to be in the API.  MockService implementations provided in the test package to assist testing
-
-
----
-
-ServiceEdgeTest added
 
 
 ---
