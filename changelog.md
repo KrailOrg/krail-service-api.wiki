@@ -2,7 +2,25 @@
 # Change Log for krail-service-api
 
 
-# [0.15.3.0](https://github.com/davidsowerby/krail-service-api/tree/) (2018-04-15)
+# [0.15.4.0](https://github.com/davidsowerby/krail-service-api/tree/) (2018-05-12)
+
+## Summary
+
+- Dependencies update
+
+
+## Issues closed
+   None
+
+## Detail
+
+Dependencies update
+
+
+---
+---
+
+# [0.15.3.0](https://github.com/davidsowerby/krail-service-api/tree/0.15.3.0) (2018-04-16)
 
 ## Summary
 
@@ -193,24 +211,6 @@ Using new EventBus wrapper from eventbus-api and eventbus-mbassador
 ## Detail
 
 Updated dependencies and gradle wrapper
-
-
----
----
-
-# [0.11.0.0.27d7c61](https://github.com/davidsowerby/krail-service-api/tree/0.11.0.0.27d7c61) (2017-08-22)
-
-## Summary
-
-- Updated krail-i18n-api
-
-
-## Issues closed
-   None
-
-## Detail
-
-Updated krail-i18n-api
 
 
 ---
